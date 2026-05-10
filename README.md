@@ -249,6 +249,8 @@ TrustDrop uses a premium fintech-grade design system inspired by Mercury:
 
 Built for Hackathon 2026 — Vizag, India 🇮🇳
 
+- [@balu061128](https://github.com/balu06128) - Contributor
+
 ---
 
 ## 📝 License
